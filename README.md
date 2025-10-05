@@ -21,7 +21,8 @@
       content: "";
       position: fixed;
       top: 0; left: 0; right: 0; bottom: 0;
-      background: url('https://i.imgur.com/o9zCLoZ.png'); /* textura noise */
+     background: url('https://i.imgur.com/vhPu1WJ.png'); /* textura noise */
+
       opacity: 0.06;
       z-index: 1;
       pointer-events: none;
