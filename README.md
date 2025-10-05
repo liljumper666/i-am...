@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lil JuMper</title>
   <style>
     /* Reset */
@@ -21,9 +21,8 @@
       content: "";
       position: fixed;
       top: 0; left: 0; right: 0; bottom: 0;
-     background: url('https://i.imgur.com/vhPu1WJ.png'); /* textura noise */
-
-      opacity: 0.06;
+      background: url('https://i.imgur.com/vhPu1WJ.png');
+      opacity: 0.05;
       z-index: 1;
       pointer-events: none;
     }
@@ -99,7 +98,6 @@
       position: relative;
     }
 
-    /* Canvas de partículas */
     #particles {
       position: fixed;
       top: 0; left: 0;
@@ -112,7 +110,7 @@
   <canvas id="particles"></canvas>
 
   <header>
-    <img src="https://i.imgur.com/3NhwfGv.png" alt="Logo Lil JuMper"> <!-- tu logo, cámbialo si quieres -->
+    <img src="https://i.imgur.com/3NhwfGv.png" alt="Logo Lil JuMper" />
     <h1>Lil JuMper</h1>
   </header>
 
@@ -152,7 +150,6 @@
   </footer>
 
   <script>
-    // Partículas moradas animadas
     const canvas = document.getElementById("particles");
     const ctx = canvas.getContext("2d");
     canvas.width = window.innerWidth;
@@ -210,4 +207,3 @@
   </script>
 </body>
 </html>
-
